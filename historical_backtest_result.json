@@ -1,0 +1,101 @@
+{
+  "roi_pct": 17.78,
+  "final_balance": 11778.47,
+  "total_trades": 6,
+  "win_rate": 83.3,
+  "profit_factor": 21.25,
+  "max_drawdown_pct": 0,
+  "total_pnl": 1778.47,
+  "trades": [
+    {
+      "day": "2026-05-30",
+      "symbol": "BNB",
+      "price": 672.027237,
+      "next_price": 724.110941,
+      "alloc": 1000.0,
+      "pnl": 400.0,
+      "exit": "TP2",
+      "score": 60,
+      "fng": 38,
+      "mom_1d": 5.81,
+      "actual_change": 7.75
+    },
+    {
+      "day": "2026-05-30",
+      "symbol": "HYPE",
+      "price": 67.954414,
+      "next_price": 68.157574,
+      "alloc": 1040.0,
+      "pnl": 155.46,
+      "exit": "HOLD+",
+      "score": 60,
+      "fng": 38,
+      "mom_1d": 9.75,
+      "actual_change": 0.3
+    },
+    {
+      "day": "2026-05-30",
+      "symbol": "CELR",
+      "price": 0.002612,
+      "next_price": 0.002683,
+      "alloc": 1055.55,
+      "pnl": 422.22,
+      "exit": "TP2",
+      "score": 60,
+      "fng": 38,
+      "mom_1d": 11.34,
+      "actual_change": 2.73
+    },
+    {
+      "day": "2026-05-31",
+      "symbol": "BNB",
+      "price": 724.110941,
+      "next_price": 692.299634,
+      "alloc": 1097.77,
+      "pnl": -87.82,
+      "exit": "SL",
+      "score": 60,
+      "fng": 38,
+      "mom_1d": 7.75,
+      "actual_change": -4.39
+    },
+    {
+      "day": "2026-05-31",
+      "symbol": "WLD",
+      "price": 0.332643,
+      "next_price": 0.373742,
+      "alloc": 1088.99,
+      "pnl": 435.59,
+      "exit": "TP2",
+      "score": 60,
+      "fng": 38,
+      "mom_1d": 9.11,
+      "actual_change": 12.36
+    },
+    {
+      "day": "2026-05-31",
+      "symbol": "TON",
+      "price": 1.902303,
+      "next_price": 1.950281,
+      "alloc": 1132.55,
+      "pnl": 453.02,
+      "exit": "TP2",
+      "score": 60,
+      "fng": 38,
+      "mom_1d": 8.02,
+      "actual_change": 2.52
+    }
+  ],
+  "balance_curve": [
+    10000,
+    10000,
+    10000,
+    10977.680350223049,
+    11778.471394266839,
+    11778.471394266839,
+    11778.471394266839,
+    11778.471394266839,
+    11778.471394266839
+  ],
+  "date_range": "2026-05-28 \u2192 2026-06-04"
+}
